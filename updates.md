@@ -9,7 +9,7 @@ permalink: /updates/
 </div>
 
 <!-- BEGIN:AUTO-UPDATES -->
-*Rolling window: 2026-11-01 to 2026-12-01. Regenerated weekly from git history.*
+*Rolling window: 2026-11-08 to 2026-12-08. Regenerated weekly from git history.*
 
 ### New guides
 
@@ -105,7 +105,7 @@ permalink: /updates/
 - Add Security category pills to security Implementation Guide cards
 - Fix category filters so Virtualization returns matching guides only
 
-_…and 9 more site commits in this window._
+_…and 7 more site commits in this window._
 
 <!-- END:AUTO-UPDATES -->
 
